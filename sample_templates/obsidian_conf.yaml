@@ -43,7 +43,7 @@ embeddings:
 
 semantic_search:
   search_type: similarity # mmr
-  max_k: 15
+  max_k: 10
 
   replace_output_path:
     - substring_search: /home/snexus/projects/knowledge-base
@@ -54,6 +54,8 @@ semantic_search:
 
   max_char_size: 4096
   query_prefix: "query: "
+  multiquery:
+    enabled: False
 
 persist_response_db_path: responses_test.db
 
